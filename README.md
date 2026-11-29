@@ -521,6 +521,7 @@
 - [EchoType](https://github.com/Talljack/echo-type) - 将听、说、读、写融合在一个工作流中
 - [Echo Loop](https://github.com/echo-loop/Echo-Loop) - 一个开源的英语听力和口语训练 App
 - [词光Word Atlas](https://github.com/designfuchen/word-atlas) - 免费开源的雅思背单词网页应用
+- [Band Score Checker](https://bandscorechecker.com/ielts-writing-task-1-checker/) - 雅思写作 AI 估分：粘贴 Task 1 或 Task 2 作文，按四项评分标准给出分数；分数和最严重的 3 处修改免费，完整反馈付费（非 IELTS 官方）
 
   
 ## 适合应试
