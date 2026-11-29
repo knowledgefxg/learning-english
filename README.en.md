@@ -517,6 +517,7 @@ Collection in progress.
 - [EchoType](https://github.com/Talljack/echo-type) - listening, speaking, reading and writing, all in one workflow
 - [Echo Loop](https://github.com/echo-loop/Echo-Loop) - An open-source app for English listening and speaking practice
 - [Word Atlas](https://github.com/designfuchen/word-atlas) - A free, open-source web app for learning IELTS vocabulary
+- [Off Grid AI Pro](https://getoffgridai.co/pro/) - Checks English grammar and tone and suggests rewrites as you type in any app, on-device (paid, closed source)
 
 ## Exam Preparation
 

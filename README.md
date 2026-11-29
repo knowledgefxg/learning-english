@@ -521,6 +521,7 @@
 - [EchoType](https://github.com/Talljack/echo-type) - 将听、说、读、写融合在一个工作流中
 - [Echo Loop](https://github.com/echo-loop/Echo-Loop) - 一个开源的英语听力和口语训练 App
 - [词光Word Atlas](https://github.com/designfuchen/word-atlas) - 免费开源的雅思背单词网页应用
+- [Off Grid AI Pro](https://getoffgridai.co/pro/) - 在任意应用中边写边检查英语语法和语气，并给出改写建议，全部在本机运行（付费，闭源）
 
   
 ## 适合应试
