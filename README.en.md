@@ -517,6 +517,7 @@ Collection in progress.
 - [EchoType](https://github.com/Talljack/echo-type) - listening, speaking, reading and writing, all in one workflow
 - [Echo Loop](https://github.com/echo-loop/Echo-Loop) - An open-source app for English listening and speaking practice
 - [Word Atlas](https://github.com/designfuchen/word-atlas) - A free, open-source web app for learning IELTS vocabulary
+- [Band Score Checker](https://bandscorechecker.com/ielts-writing-task-1-checker/) - AI band estimates for IELTS Writing Task 1 and Task 2 on all four criteria; scores and the 3 most serious corrections are free, full feedback is paid (not affiliated with IELTS)
 
 ## Exam Preparation
 
