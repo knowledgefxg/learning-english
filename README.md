@@ -429,6 +429,7 @@
 - [人生进阶指南](https://github.com/byoungd/up) - 英语出发的AI 时代终身学习指南
 - [Book Dash](https://bookdash.org/books/) - 提供各种类型英文绘本的公益性网站
 - [PlayVisualNovels](https://playvisualnovels.com/) - 免费在线畅玩各种英文视觉小说游戏
+- [MyOnlineStories](https://myonlinestories.top/) - 免费免登录的开源互动小说、视觉小说与文字冒险在线图书馆，收录 220+ 部支持分支选择与多结局的英文及中英双语互动故事，打开网页即可在沉浸式阅读中练习英语
 
 ## 社交媒体
 
