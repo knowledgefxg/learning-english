@@ -122,6 +122,7 @@ International radio stations for passive listening practice.
 - [ESPN Radio](https://www.espn.com/espnradio/) - Sports news, commentary, and live coverage
 - [OneStop Radio](https://theonestopradio.com/) - Free access to 67,000+ stations from 190+ countries
 - [Radio Garden](https://radio.garden/settings) - Explore global radio stations on a map
+- [Slow English FM](https://slowenglish.fm/) - 24/7 live radio in slow, easy English: world news, stories, live word-by-word transcript
 
 ### ASMR 🎧
 
