@@ -522,6 +522,7 @@
 - [EchoType](https://github.com/Talljack/echo-type) - 将听、说、读、写融合在一个工作流中
 - [Echo Loop](https://github.com/echo-loop/Echo-Loop) - 一个开源的英语听力和口语训练 App
 - [词光Word Atlas](https://github.com/designfuchen/word-atlas) - 免费开源的雅思背单词网页应用
+- [Mipha](https://mipha.ai/zh-Hans) - 用真实的 YouTube 视频练英语听力，字幕经人工校对；哪个词没听清，点它就从那里重听，也可以慢放、单句循环跟读；每句有中文翻译，重点词句有中文讲解。看视频、字幕、翻译和查词免费，单词练习和复习安排需要付费的 Pro
 
   
 ## 适合应试
