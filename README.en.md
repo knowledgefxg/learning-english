@@ -147,6 +147,7 @@ Relaxing listening practice — also great for falling asleep.
 - [HelloTalk](https://www.hellotalk.com/) - Find language partners
 - [Speechling](https://speechling.com/) - Get pronunciation feedback
 - [SmallTalk2Me](https://smalltalk2.me/) - AI-powered speaking practice
+- [LanguagecertLab](https://languagecertlab.com/) - Independent LanguageCert Academic speaking practice site: Part 1–4 question banks and a 14-minute AI speaking mock test (one full mock free after signing up; more practice needs a one-time VIP purchase). Not affiliated with LanguageCert.
 - [Pronunciation tongue position guide (Bilibili)](https://www.bilibili.com/video/BV1Ji4y1P7Lu) - Visual tongue position diagrams for pronunciation
 
 ## Video Learning
