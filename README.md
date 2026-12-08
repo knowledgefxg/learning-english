@@ -146,6 +146,7 @@
 - [HelloTalk](https://www.hellotalk.com/) - 寻找语言伙伴
 - [Speechling](https://speechling.com/) - 获取发音反馈
 - [SmallTalk2Me](https://smalltalk2.me/) - AI驱动的口语练习工具
+- [LanguagecertLab](https://languagecertlab.com/zh/) - 独立的朗思Academic（LanguageCert Academic）口语练习网站：Part 1–4 题库、约 14 分钟 AI 口语模考（免费注册后可用一套），更多练习需一次性购买 VIP；与 LanguageCert 无关
 - [发音技巧舌位图解](https://www.bilibili.com/video/BV1Ji4y1P7Lu) - 有具体舌位图，对发音很有帮助
 
 ## 视频学习
