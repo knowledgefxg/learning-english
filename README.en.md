@@ -390,6 +390,7 @@ Requires some English foundation — encourage active communication with interna
 - [English Grammar Network (英语语法网)](http://www.yygrammar.com/) - Clear grammar explanations
 - [Visuwords](https://visuwords.com/) - Interactive visual dictionary
 - [EAP Foundation](https://www.eapfoundation.com/) - Academic English resources
+- [English Rove – B1 Listening & Grammar Practice](https://englishrove.com/listening/a-food-rescue-project/) - Free, no-signup CEFR A1–B2 interactive English exercises (listening with transcripts & speed control, grammar comparisons like [Present Perfect vs. Past Simple](https://englishrove.com/grammar/present-perfect-vs-past-simple-exercises/), with answer explanations)
 - [BBC Learning English](https://www.bbc.co.uk/learningenglish) - Free BBC English resources
 - [Youglish](https://youglish.com/) - Real pronunciation from YouTube clips
 - [Quizlet](https://quizlet.com/cn) - Flashcards and study modes

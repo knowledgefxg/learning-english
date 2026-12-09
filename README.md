@@ -392,6 +392,7 @@
 - [英语语法网](http://www.yygrammar.com/) - 清晰的语法讲解，语法爱好者福音
 - [Visuwords](https://visuwords.com/) - 一个生动的交互式英语词典，可以将词语之间的关系以图形化的方式展示出来
 - [EAP Foundation](https://www.eapfoundation.com/) - 网站主要关注学术英语。提供了很多有用的资源，帮助提升写作、阅读、听力和语言能力
+- [English Rove 互动练习](https://englishrove.com/listening/a-food-rescue-project/) - 免注册 CEFR A1–B2 免费互动练习（含可调速听力与文字稿、以及[现在完成时 vs 一般过去时](https://englishrove.com/grammar/present-perfect-vs-past-simple-exercises/)等逐题错因解析）
 - [BBC Learning English](https://www.bbc.co.uk/learningenglish) - BBC出品的免费英语学习资源库
 - [Youglish](https://youglish.com/) - 通过YouTube视频片段学习英语单词的真实发音
 - [Quizlet](https://quizlet.com/cn) - 制作和分享在线词卡的学习工具，支持多种学习模式
