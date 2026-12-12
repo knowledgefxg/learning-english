@@ -507,6 +507,7 @@
 - [ElevenLabs](https://elevenlabs.io/) - 一个AI驱动的语音合成平台，能帮助用户轻松生成自然流畅的语音内容，尤其适合播客、视频配音或语言学习练习。
 - [不背句子](https://www.bubeijuzi.com/) - 新概念英语课文默写软件 学一课 默写一课 强化记忆 让语言表达精准
 - [Numblr](https://numblr.io) - 专门练英语数字听力的免费网页应用，通过听日期、时间、电话号码、金额等真实场景中的数字并打出来，帮助备考雅思/托福/PTE的学习者提升数字听写能力
+- [万卷听逐句听写](https://wanjuanting.com/english-dictation) - 按中考、高考、四级或六级难度听写英语句子，提交后逐词核对漏词和拼写错误。免登录试练 3 句，登录后可免费继续。
 - [多多记单词](https://ddjdc.com/) - 艾宾浩斯抗遗忘在线背词工具
 - [LLPlayer](https://github.com/umlx5h/LLPlayer) - 开源的语言学习播放器，支持双语字幕、AI 生成字幕、实时翻译等功能
 - [Backyard AI](https://backyard.ai/) - AI角色扮演应用，支持语音和文字，可以涩涩
