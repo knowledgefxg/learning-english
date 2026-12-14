@@ -234,6 +234,7 @@
 - [Apex Psychology](https://www.youtube.com/@ApexPsychologyYT) - 一个用卡通动画通俗解读日常心理现象的心理学科普频道
 - [DASA Daily English](https://www.youtube.com/@DailyEnglishwithDASA) - 用几分钟火柴人动画讲解实用英语知识与学习方法
 - [Jon Peng English](https://www.youtube.com/@JonPengEnglish) - 用情景短剧教中文母语者在真实场景中说地道英语
+- [madeline argy](https://www.youtube.com/@madelineargy) - 唠嗑式独白、生活 vlog 和播客为主提升英语口语和听力
 
 ### 学习视频 📺
 
