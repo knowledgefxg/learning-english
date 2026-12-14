@@ -234,6 +234,8 @@ Recommended English learning channels.
 - [Apex Psychology](https://www.youtube.com/@ApexPsychologyYT) - A psychology channel that uses cartoon animation to explain everyday psychological phenomena in plain terms
 - [DASA Daily English](https://www.youtube.com/@DailyEnglishwithDASA) - Short stick-figure animations explaining practical English and effective learning methods
 - [Jon Peng English](https://www.youtube.com/@JonPengEnglish) - Real-life skits that teach native Chinese speakers natural English for everyday situations
+- [madeline argy](https://www.youtube.com/@madelineargy) - Chatty British monologues, lifestyle vlogs and podcasts
+
 
 ### Learning Videos 📺
 
