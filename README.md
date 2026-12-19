@@ -344,6 +344,8 @@
 - [Human Brain Cloud](https://www.humanbraincloud.com/) - 一款大型多人词语联想游戏，它既简单又复杂
 - [itch](https://itch.io/) - 大量英语游戏游玩下载平台，不仅可以下载还有很多可以浏览器玩耍
 - [ztype](https://zty.pe/) - 挺带感的英语打字射击游戏
+- [word-defense](https://github.com/niannianweike/word-defense/) - 仿植物大战僵尸的开源单词对战游戏项目
+- [Bingelang](http://murmurfalls.com/) - 能边玩边学的语言游戏网站
 
 ### 单机游戏 🎮
 
