@@ -344,6 +344,8 @@ No download required — play directly in your browser.
 - [Human Brain Cloud](https://www.humanbraincloud.com/) - Multiplayer word association game
 - [itch.io](https://itch.io/) - English indie games — browser and download
 - [ztype](https://zty.pe/) - Typing shooter game
+- [Bingelang](http://murmurfalls.com/) - A language-learning game site where you learn while you play
+- [word-defense](https://github.com/niannianweike/word-defense) - An open-source, Plants vs. Zombies–style vocabulary battle game
 
 ### Single-Player Games 🎮
 
