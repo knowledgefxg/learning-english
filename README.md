@@ -346,6 +346,7 @@
 - [ztype](https://zty.pe/) - 挺带感的英语打字射击游戏
 - [word-defense](https://github.com/niannianweike/word-defense/) - 仿植物大战僵尸的开源单词对战游戏项目
 - [Bingelang](http://murmurfalls.com/) - 能边玩边学的语言游戏网站
+- [Daily Tea Connections](https://www.prefecturestea.com/daily-tea-connections) - 免费免登录的每日 4×4 英语单词归类联想游戏，围绕茶饮、咖啡馆、产地与双关词义将 16 个英文词分成 4 组，适合日常积累英语词汇与语感
 
 ### 单机游戏 🎮
 
