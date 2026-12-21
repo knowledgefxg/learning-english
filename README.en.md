@@ -559,6 +559,7 @@ Resources for exam-focused English learning.
 - [Free Kids Books](https://freekidsbooks.org/) - Free children's English books, no ads
 - [T-Series Kids Hut](https://www.youtube.com/@kidshut) - English nursery rhymes and stories
 - [Cambridge KET/PET/FCE Picture Flashcards](https://shelfom.github.io/free-english-learning-tools/#cambridge-english) - Every word on the KET and PET lists plus FCE core words, each with a storybook picture and British audio, free with no sign-up
+- [DC Kids](https://www.youtube.com/DCKids) - Learn English with Superheroes
 
 ## FAQ
 
