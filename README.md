@@ -346,6 +346,7 @@
 - [ztype](https://zty.pe/) - 挺带感的英语打字射击游戏
 - [word-defense](https://github.com/niannianweike/word-defense/) - 仿植物大战僵尸的开源单词对战游戏项目
 - [Bingelang](http://murmurfalls.com/) - 能边玩边学的语言游戏网站
+- [lingoXpress](https://www.lingoxpress.com/ch/yingyu/youxi) - 免费的英语单词小游戏，有填字游戏、猜单词、拼写比赛，还有吃豆人式的拼词游戏，中文界面，大多数游戏无需注册
 
 ### 单机游戏 🎮
 
