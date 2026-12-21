@@ -413,6 +413,7 @@
 - [Shana Project](https://www.shanaproject.com/) - 免费提供英语配音的动漫下载网站
 - [English Reader](https://read.english-reader.com/) - 英语阅读网站，一键查词、朗读、翻译、生词管理
 - [TV garden](https://tv.garden/) - 这个网站可收看全世界各国的电视台
+- [Pultonaut](https://pultonaut.app/zh/live/) - 免费在线看世界各国的电视直播和电台，可按国家和类型筛选，适合练习英语听力，无需注册
 - [Froniters for young minds](https://kids.frontiersin.org/) - 里面有大量科普文章和全彩色精美英文电子书PDF版免费下载，英文难度都是B1-B2
 - [AI学习新概念英语](https://learnenai.com/) - 一个学习新概念英语的网站。词汇分析、语法句型解析、中英对照
 - [Progressive Phonics](https://www.progressivephonics.com/) - 一个完全免费的在线英语阅读教学项目，专为帮助孩子学习阅读和拼写而设计
