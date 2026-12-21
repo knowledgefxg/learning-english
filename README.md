@@ -563,6 +563,7 @@
 - [freekidsbooks](https://freekidsbooks.org/) - 无套路无广告，主要提供免费儿童英文书籍的网站
 - [T-Series Kids Hut](https://www.youtube.com/@kidshut) - 提供各种英文儿歌和故事节目
 - [剑桥 KET/PET/FCE 插画词卡](https://shelfom.github.io/free-english-learning-tools/#cambridge-english) - 剑桥 KET、PET 官方词表和 FCE 核心词，每个词一幅绘本插画，英式发音，免费无需注册
+- [DC Kids](https://www.youtube.com/DCKids) - 跟着超级英雄学英语
 
 ## 常见问题
 
