@@ -465,6 +465,7 @@
 - [考研英语田静](https://b23.tv/3GKoAUT)
 - [张俊杰老师](https://b23.tv/Z5gU8PM)
 - [英语的平行世界](https://space.bilibili.com/388576777)
+- [莎士比亚鸭](https://space.bilibili.com/3546824010893369)
 
 ### Telegram
 
