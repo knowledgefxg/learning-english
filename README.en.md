@@ -464,6 +464,7 @@ Valuable accounts across platforms for English learning.
 - [Tian Jing — Postgraduate English](https://b23.tv/3GKoAUT)
 - [Zhang Junjie](https://b23.tv/Z5gU8PM)
 - [Parallel World of English (英语的平行世界)](https://space.bilibili.com/388576777)
+- [莎士比亚鸭](https://space.bilibili.com/3546824010893369)
 
 ### Telegram
 
