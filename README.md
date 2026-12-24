@@ -314,6 +314,7 @@
 - [英语小说网](https://yingyuxiaoshuo.com/) - 专门为想通过读小说来学英语的人打造
 - [ReadWorks](https://www.readworks.org/) - 海量的分级阅读文章
 - [LibriVox](https://librivox.org/) - 一个免费提供各种有声书下载的网站
+- [bibooks](https://bibooks.org/languages/english) - 双语有声书，每句原文配译文，两种语言都有朗读，文字随音频同步，可免费阅读和收听
 
 ### 英文漫画 📚
 
