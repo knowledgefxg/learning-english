@@ -346,6 +346,7 @@ No download required — play directly in your browser.
 - [ztype](https://zty.pe/) - Typing shooter game
 - [Bingelang](http://murmurfalls.com/) - A language-learning game site where you learn while you play
 - [word-defense](https://github.com/niannianweike/word-defense) - An open-source, Plants vs. Zombies–style vocabulary battle game
+- [TrioNine](https://trionine.day/) - Free daily word-association puzzle: sort nine words into three connected groups of three, with hints and explanations
 
 ### Single-Player Games 🎮
 

@@ -346,6 +346,7 @@
 - [ztype](https://zty.pe/) - 挺带感的英语打字射击游戏
 - [word-defense](https://github.com/niannianweike/word-defense/) - 仿植物大战僵尸的开源单词对战游戏项目
 - [Bingelang](http://murmurfalls.com/) - 能边玩边学的语言游戏网站
+- [TrioNine](https://trionine.day/) - 免费每日英语词语联想游戏：把九个单词分成三个有联系的三人组，带提示和解释，无需注册即可在浏览器游玩（免费，站内有广告）
 
 ### 单机游戏 🎮
 
