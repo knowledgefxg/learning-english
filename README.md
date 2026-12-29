@@ -368,6 +368,7 @@
 - [维多利亚3](https://store.steampowered.com/app/529340/Victoria_3/) - 通过管理19世纪国家的方式学习历史、政治、经济、外交等领域的专业英语词汇和表达
 - [金融帝国实验室](https://www.capitalismlab.com/educational-uses-cn/) - 通过经营金融公司模拟来掌握金融、投资、商业管理等领域的英语专业术语和表达方式
 - [接线疑云](https://store.steampowered.com/app/1771980/_The_Operator/) - 通过各种互动解谜帮助你提升英语
+- [云霄一刻](https://store.steampowered.com/app/2251220/High_Times/) - 倾听顾客的烦恼，了解他们的生活和感情
   
   有英文配音的galgame：这些游戏特别适合想通过故事学英语的人，喜欢互动叙事的玩家⬇️
 
