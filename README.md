@@ -120,6 +120,7 @@
 - [ESPN Radio](https://www.espn.com/espnradio/) - 专注体育新闻和评论和直播
 - [OneStop Radio](https://theonestopradio.com/) - 一个可以免费收听全球190多个国家67000+电台的平台
 - [Radio Garden](https://radio.garden/settings) - 全球广播电台
+- [Slow English FM](https://slowenglish.fm/) - 24小时慢速简单英语直播电台，有世界新闻和故事，实时字幕逐词高亮
 
 ### ASMR专题 🎧
 
