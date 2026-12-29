@@ -367,6 +367,7 @@ Mostly available on Steam — download required.
 - [Football Manager 2024](https://store.steampowered.com/app/2252570/Football_Manager_2024/) - Sports, management, and media English
 - [Capitalism Lab](https://www.capitalismlab.com/educational-uses-cn/) - Finance, investment, and business management terms
 - [The Operator](https://store.steampowered.com/app/1771980/_The_Operator/) - Interactive puzzles to improve English
+- [High Times](https://store.steampowered.com/app/2251220/High_Times/) - Listen to your customers' troubles and get to know their lives and relationships
 
   English-dubbed visual novels — great for story-driven learners:
 
