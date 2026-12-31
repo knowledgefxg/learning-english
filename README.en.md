@@ -346,6 +346,7 @@ No download required — play directly in your browser.
 - [ztype](https://zty.pe/) - Typing shooter game
 - [Bingelang](http://murmurfalls.com/) - A language-learning game site where you learn while you play
 - [word-defense](https://github.com/niannianweike/word-defense) - An open-source, Plants vs. Zombies–style vocabulary battle game
+- [Zorti](https://zorti.pages.dev/) - Five-question daily English challenges with answer explanations, vocabulary games, and multiplayer practice; no sign-up required for the daily challenge.
 
 ### Single-Player Games 🎮
 
