@@ -489,6 +489,7 @@
 - [Lexile](https://hub.lexile.com/) - 专注于帮助用户找到适合其阅读水平的书籍、文章和其他教育资源。该平台通过蓝思指数评估文本的难度，帮助用户根据个人阅读能力选择合适的材料
 - [Enjoy](https://1000h.org/) - 开源的AI英语助教
 - [PlayPhrase](https://www.playphrase.me/) - 让你通过搜索电影片段来学习英语短语的实际使用场景，是个把电影变成英语学习工具的网站
+- [XO English](https://www.xoenglish.com/zh-hans/tools/movie-quote-finder/) - 免费免登录、无 5 段播放限制的 494 万句美剧/电影/TED/原著台词视频搜索引擎，支持任意短语自动连播 5 段原片、前后三句完整语境、11 语对照与 45 秒无字幕盲听测试
 - [巴别英语](https://www.babelabc.com/) - 通过精选影视片段来学习地道英语口语和表达的学习软件，每个片段都配有详细讲解
 - [Grammarly](https://www.grammarly.com/) - 强大的英语写作辅助工具，能够帮助用户检测和纠正语法、拼写、标点、句子结构等方面的错误
 - [Fix My Message](https://fixmymessage.com/) - 免费的AI语法检查工具，即时修正语法、拼写和标点错误，最适合短文本检查
